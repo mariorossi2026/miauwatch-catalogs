@@ -1,0 +1,199 @@
+[
+  {
+    "type": "cardigann",
+    "url": "https://github.com/mariorossi2026/miauwatch-catalogs/tree/main/definitions"
+  },
+  {
+    "type": "cardigann",
+    "url": "https://github.com/Prowlarr/Indexers/tree/master/definitions/v11"
+  },
+  {
+    "type": "cardigann",
+    "url": "https://github.com/Jackett/Jackett/tree/master/src/Jackett.Common/Definitions"
+  },
+  {
+    "type": "stremio",
+    "definition": [
+      {
+        "id": "torrentio",
+        "manifestUrl": "https://torrentio.strem.fun/manifest.json",
+        "manifest": {
+          "name": "Torrentio"
+        },
+        "configureUrl": "https://torrentio.strem.fun/configure"
+      },
+      {
+        "id": "torrentio-no-cams",
+        "manifestUrl": "https://torrentio.strem.fun/sort=qualitysize|qualityfilter=scr,cam/manifest.json",
+        "manifest": {
+          "name": "Torrentio (largest first, no cams)"
+        }
+      },
+      {
+        "id": "comet",
+        "manifestUrl": "https://comet.elfhosted.com/manifest.json",
+        "manifest": {
+          "name": "Comet"
+        },
+        "configureUrl": "https://comet.elfhosted.com/configure"
+      },
+      {
+        "id": "ilcorsaroviola",
+        "manifestUrl": "https://icv.stremio-italia.eu/manifest.json",
+        "manifest": {
+          "name": "IlCorsaroViola (Italian)"
+        }
+      },
+      {
+        "id": "mammamia",
+        "manifestUrl": "https://mammamia-e5ib.onrender.com/fFNDfFNDX01GUHw=/manifest.json",
+        "manifest": {
+          "name": "MammaMia (Italian)"
+        }
+      },
+      {
+        "id": "streamvix",
+        "manifestUrl": "https://streamvix.stremio-italia.eu/manifest.json",
+        "manifest": {
+          "name": "StreamViX (Italian)"
+        }
+      },
+      {
+        "id": "easystreams",
+        "manifestUrl": "https://easystreams.realbestia.com/manifest.json",
+        "manifest": {
+          "name": "Easy Streams (Italian)"
+        }
+      },
+      {
+        "id": "hdhub",
+        "manifestUrl": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/manifest.json",
+        "manifest": {
+          "name": "HdHub"
+        }
+      },
+      {
+        "id": "mediafusion",
+        "manifestUrl": "https://mediafusion.elfhosted.com/manifest.json",
+        "manifest": {
+          "name": "MediaFusion"
+        },
+        "configureUrl": "https://mediafusion.elfhosted.com/configure"
+      },
+      {
+        "id": "torrentsdb",
+        "manifestUrl": "https://torrentsdb.com/manifest.json",
+        "manifest": {
+          "name": "TorrentsDB"
+        }
+      },
+      {
+        "id": "meteor",
+        "manifestUrl": "https://meteorfortheweebs.midnightignite.me/stremio/manifest.json",
+        "manifest": {
+          "name": "Meteor"
+        }
+      },
+      {
+        "id": "torrentclaw",
+        "manifestUrl": "https://torrentclaw.com/api/stremio/manifest.json",
+        "manifest": {
+          "name": "TorrentClaw"
+        }
+      },
+      {
+        "id": "ytztvio",
+        "manifestUrl": "https://ytztvio.galacticcapsule.workers.dev/manifest.json",
+        "manifest": {
+          "name": "Ytztvio (YTS and EZTV)"
+        }
+      },
+      {
+        "id": "aniscraper",
+        "manifestUrl": "https://c5541ffce7d3-aniscraper.baby-beamup.club/manifest.json",
+        "manifest": {
+          "name": "AniScraper (anime)"
+        }
+      },
+      {
+        "id": "notorrent",
+        "manifestUrl": "https://addon.notorrent2.workers.dev/manifest.json",
+        "manifest": {
+          "name": "NoTorrent"
+        }
+      },
+      {
+        "id": "penguplay",
+        "manifestUrl": "https://pengu.uk/manifest.json",
+        "manifest": {
+          "name": "PenguPlay"
+        }
+      },
+      {
+        "id": "internet-archive",
+        "manifestUrl": "https://archive-addon.onrender.com/manifest.json",
+        "manifest": {
+          "name": "Internet Archive Movies & Shows"
+        }
+      }
+    ]
+  },
+  {
+    "type": "stremio",
+    "definition": {
+      "version": 1,
+      "name": "Stremio Addons",
+      "attribution": {
+        "name": "Stremio Addons",
+        "url": "https://stremio-addons.net"
+      },
+      "api": {
+        "url": "https://stremio-addons.net/api/v0/addons",
+        "query": {
+          "limit": 100,
+          "nsfw": "exclude",
+          "category": [
+            "torrents",
+            "http+streams"
+          ],
+          "sort_by": "createdAt",
+          "order": "asc"
+        },
+        "items": "/addons",
+        "pagination": {
+          "type": "cursor",
+          "parameter": "cursor",
+          "next": "/pagination/nextCursor"
+        },
+        "mapping": {
+          "id": "/uuid",
+          "manifestUrl": "/manifestUrl",
+          "manifest": "/manifest",
+          "instances": "/instances"
+        }
+      }
+    }
+  },
+  {
+    "type": "nuvio",
+    "definition": {
+      "version": 1,
+      "name": "PriSynx",
+      "attribution": {
+        "name": "PriSynx",
+        "url": "https://github.com/qwertyuiop8899/PriSynx"
+      },
+      "api": {
+        "url": "https://raw.githubusercontent.com/qwertyuiop8899/PriSynx/main/manifest.json",
+        "items": "/scrapers",
+        "mapping": {
+          "id": "/id",
+          "name": "/name",
+          "version": "/version",
+          "filename": "/filename",
+          "supportedTypes": "/supportedTypes"
+        }
+      }
+    }
+  }
+]
